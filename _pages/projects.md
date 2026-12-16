@@ -26,8 +26,9 @@ Publically funded projects: [JSPS KAKEN](https://nrid.nii.ac.jp/en/nrid/10000609
           <br>
           <a href="https://li-huiyong.github.io/MetaStep">Project Page</a>
           |
-          <a href="https://doi.org/10.48550/arXiv.2504.03068">arxiv</a>
-          | Code
+          <a href="https://li-huiyong.github.io/MetaStep/#publications">Publications</a>
+          | 
+          <a href="https://github.com/open-aied/coderunner-agent">CodeRunner Agent</a>
         </p>
         <p>
           This project aims to develop MetaStep, an LLM-based support system designed to promote self-regulated learning in introductory programming education. By seamlessly integrating students’ cognitive and metacognitive models into LLM-based scaffolding, MetaStep enables a gradual transfer of regulatory control from AI to students, supporting their development into self-directed learners.
@@ -49,6 +50,8 @@ Publically funded projects: [JSPS KAKEN](https://nrid.nii.ac.jp/en/nrid/10000609
           <time datetime="2026-10-01">2026-10-01</time> – <time datetime="2027-09-30">2027-09-30</time>
           <br>
           <a href="https://li-huiyong.github.io/GazeAgency/">Project Page</a>
+          |
+          <a href="https://li-huiyong.github.io/GazeAgency/#publications">Publications</a>
         </p>
         <p>
           This Japan–India collaborative project investigates <strong>dynamic AOI tracking and machine learning</strong> as methods for understanding <strong>learner agency</strong> in AI-mediated online learning environments. Integrating gaze analysis, behavioural pattern detection, and NLP-based descriptions, the project will extend existing analytical methods and evaluate their applicability within Kyushu University’s AI-supported learning environment. It aims to advance methodological approaches for investigating learner agency, generate preliminary findings and strengthen international collaboration in AI-supported education and learning analytics.
@@ -154,7 +157,7 @@ Publically funded projects: [JSPS KAKEN](https://nrid.nii.ac.jp/en/nrid/10000609
           <br>
           2018-11-15 - 2023-03-31
           <br>
-          <a href="https://www.let.media.kyoto-u.ac.jp/en/project/sip/">Project Page</a>
+          <a href="https://www.let.media.kyoto-u.ac.jp/en/sip2/">Project Page</a>
           |
           <a href="https://www8.cao.go.jp/cstp/gaiyo/sip/sip2_seika/big3.pdf">Final Report in JP (p.31-36)</a>
         </p>
