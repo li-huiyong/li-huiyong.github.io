@@ -55,9 +55,11 @@ author_profile: true
 
 ### <span style="color: Salmon; ">International Conference</span>
 
-* Boxuan Ma, Huiyong Li, Kyosuke Takami, Shin'Ichi Konomi. (2026). **CodeRunner Agent: An Open-Source Moodle Plugin for LLM-Powered Self-Regulated Learning Support in Programming Practice.** _Proceedings of the 34th International Conference on Computers in Education (ICCE2026), (in press)_
+* Boxuan Ma, Huiyong Li, Li Chen, Yiling Dai, Gen Li, Wei Shi, Kyosuke Takami, Shin'Ichi Konomi. (2027).  **How Learners Use AI Support During Programming Problem Solving in an SRL-Scaffolded Environment.** _Proceedings of the 17th International Conference on Learning Analytics and Knowledge (LAK27), (in press)_ [PDF](https://www.researchgate.net/publication/418657706_How_Learners_Use_AI_Support_During_Programming_Problem_Solving_in_an_SRL-Scaffolded_Environment){:target="_blank"}
 
-* Xiaonan Wang, Yi Sun, Huiyong Li, Wei Shi, Hidenari Kiyomitsu, Chengjiu Yin. (2026). **Reproducing the Note Type Taxonomy for Programming Video Annotations with Rules, ML, and LLMs.** _Proceedings of the 34th International Conference on Computers in Education (ICCE2026), (in press)_
+* Boxuan Ma, Huiyong Li, Kyosuke Takami, Shin'Ichi Konomi. (2026). **CodeRunner Agent: An Open-Source Moodle Plugin for LLM-Powered Self-Regulated Learning Support in Programming Practice.** _Proceedings of the 34th International Conference on Computers in Education (ICCE2026), _ 2026.12. [PDF](https://www.researchgate.net/publication/419374588_CodeRunner_Agent_An_Open-Source_Moodle_Plugin_for_LLM-Powered_Self-Regulated_Learning_Support_in_Programming_Practice){:target="_blank"}
+
+* Xiaonan Wang, Yi Sun, Huiyong Li, Wei Shi, Hidenari Kiyomitsu, Chengjiu Yin. (2026). **Reproducing the Note Type Taxonomy for Programming Video Annotations with Rules, ML, and LLMs.** _Proceedings of the 34th International Conference on Computers in Education (ICCE2026), _ 2026.12. [PDF](https://www.researchgate.net/publication/419375628_Reproducing_the_Note_Type_Taxonomy_for_Programming_Video_Annotations_with_Rules_ML_and_LLMs){:target="_blank"}
 
 * Boxuan Ma, Huiyong Li. (2026). **Deriving Common Novice Programming Error Patterns from Student Submissions using LLMs.** _Proceedings of the 2nd International Conference on Learning Evidence and Analytics (ICLEA2026), 6321._ 2026.06. [PDF](https://library.apsce.net/index.php/ICLEA/article/view/6321){:target="_blank"} [Poster](https://www.researchgate.net/publication/408573461_Deriving_Common_Novice_Programming_Error_Patterns_from_Student_Submissions_using_LLMs){:target="_blank"}
 
