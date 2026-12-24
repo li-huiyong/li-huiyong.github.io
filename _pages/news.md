@@ -7,7 +7,9 @@ author_profile: true
 
 {% include base_path %}
 
-* 11/2026: Paper on [**Three Years with Classroom AI in Introductory Programming: Shifts in Student Awareness, Interaction, and Performance**](https://doi.org/10.1145/3862769) was published in [ACM Transactions on Computing Education](https://dl.acm.org/toc/toce/justaccepted).
+* 11/2026: Paper on [**How Learners Use AI Support During Programming Problem Solving in an SRL-Scaffolded Environment.**](https://www.researchgate.net/publication/418657706_How_Learners_Use_AI_Support_During_Programming_Problem_Solving_in_an_SRL-Scaffolded_Environment) was accepted to [LAK27](https://www.solaresearch.org/events/lak/lak27/).
+
+* 11/2026: Paper on [**Three Years with Classroom AI in Introductory Programming: Shifts in Student Awareness, Interaction, and Performance**](https://doi.org/10.1145/3862769) was published in [ACM Transactions on Computing Education](https://dl.acm.org/journal/toce).
 
 * 10/2026: Project proposal on **GazeAgency: Utilising Dynamic AOI tracking and Machine Learning for Investigating Learner Agency in AI-Mediated Online Learning Environments** was accepted by JST LOTUS Programme. Please check the [Website](https://li-huiyong.github.io/GazeAgency/)
 
